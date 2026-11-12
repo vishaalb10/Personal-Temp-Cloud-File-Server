@@ -49,3 +49,9 @@ The included Dockerfile listens on `PORT`, which defaults to `8080`.
 - Anyone with a passkey can access its files, so use a passkey that is difficult to guess.
 - Files are not deleted automatically. Delete shared files within seven days.
 
+## Development Note
+
+AI was used to help write the front-end code. For the back-end, I primarily wrote and developed the code myself, using a little AI assistance to understand certain concepts, code functionality, and implementation details.
+
+I also used AI as a learning tool to better understand how the different things of the code work together and also used to debug the codebase.
+
