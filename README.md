@@ -144,6 +144,8 @@ The developer does not encourage or endorse the misuse of this application. User
 
 ## Development Note
 
-AI was used to help write the front-end code. For the back-end, I primarily wrote and developed the code myself, using a little AI assistance to understand certain concepts, code functionality, and implementation details.
+AI was used to help write the front-end code. I primarily developed the backend myself, with some AI assistance to understand concepts and implementation details.
 
-I also used AI as a learning tool to better understand how the different parts of the code work together and to help debug the codebase.
+Through this project, I gained practical experience with Java, Spring Boot, REST APIs, Cloudinary integration, and Docker. I also learned how frontend and backend components communicate, how to handle file operations, and how to debug and troubleshoot issues.
+
+AI was also used as a learning tool to understand unfamiliar concepts and improve my problem-solving skills.
